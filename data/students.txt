@@ -1,0 +1,11 @@
+roll,name,dept,cgpa,status
+BSAI-23-001,Ahmed Raza,AI,3.75,active
+BSAI-23-002,Sara Khan,AI,3.40,active
+BSAI-23-003,Bilal Hussain,AI,2.90,active
+BSAI-23-004,Ayesha Tariq,AI,3.95,active
+BSAI-23-005,Hamza Sheikh,SE,3.10,active
+BSAI-23-006,Mariam Iqbal,SE,2.60,active
+BSAI-23-007,Usman Farooq,SE,3.55,active
+BSAI-23-008,Zainab Malik,CS,3.20,inactive
+BSAI-23-009,Faizan Ali,CS,2.45,active
+BSAI-23-010,Hira Aslam,CS,3.80,active

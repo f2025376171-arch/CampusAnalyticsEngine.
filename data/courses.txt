@@ -1,0 +1,9 @@
+code,title,credits,seats,prereq
+CS101,Programming Fundamentals,4,40,NONE
+CS102,Object Oriented Programming,3,40,CS101
+MT101,Calculus I,3,50,NONE
+MT102,Calculus II,3,50,MT101
+AI201,Intro to Artificial Intelligence,3,35,CS101
+AI202,Machine Learning,3,30,AI201
+EE101,Digital Logic Design,3,40,NONE
+HU101,Communication Skills,2,60,NONE
